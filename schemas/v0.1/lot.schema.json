@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://betterdata.dev/signal-tags/schemas/v0.1/lot.schema.json",
+  "title": "Lot",
+  "$comment": "Optional extension schema for lot-level batch traceability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "lotNumber", "productId", "organizationId", "createdAt"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "lotNumber": { "type": "string", "minLength": 1 },
+    "productId": { "type": "string", "minLength": 1 },
+    "organizationId": { "type": "string", "minLength": 1 },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "expiresAt": { "type": "string", "format": "date-time" },
+    "quantity": { "type": "integer", "minimum": 0 },
+    "metadata": { "type": "object", "additionalProperties": true },
+    "_note": { "type": "string" }
+  }
+}

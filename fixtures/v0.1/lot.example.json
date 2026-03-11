@@ -1,0 +1,13 @@
+{
+  "id": "lot_example_001",
+  "lotNumber": "LOT-2026-0001",
+  "productId": "prod_example_001",
+  "organizationId": "org_example",
+  "createdAt": "2026-02-25T09:00:00.000Z",
+  "expiresAt": "2027-02-25T09:00:00.000Z",
+  "quantity": 1200,
+  "metadata": {
+    "source": "fixture"
+  },
+  "_note": "Testing fixture only. Not production data."
+}

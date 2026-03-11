@@ -1,0 +1,57 @@
+{
+  "name": "@betterdata/signal-tags-schema",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Open schema library for Signal Tags - verifiable product identity and traceability events.",
+  "keywords": [
+    "signal-tags",
+    "supply-chain",
+    "traceability",
+    "provenance",
+    "epcis",
+    "json-schema"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./schemas/*": "./schemas/*",
+    "./fixtures/*": "./fixtures/*"
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "fixtures",
+    "adapters",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "pnpm build",
+    "test": "vitest run",
+    "validate": "node scripts/validate-fixtures.js",
+    "lint:schemas": "ajv validate -s schemas/v0.1/*.schema.json || echo 'add fixture targets'"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/betterdataco/bd-forge-main.git",
+    "directory": "packages/signal-tags-schema"
+  },
+  "homepage": "https://betterdata.co/signal-tags",
+  "bugs": {
+    "url": "https://github.com/betterdataco/bd-forge-main/issues"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

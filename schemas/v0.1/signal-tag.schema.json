@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://betterdata.dev/signal-tags/schemas/v0.1/signal-tag.schema.json",
+  "title": "SignalTag",
+  "$comment": "Canonical schema for a verifiable physical product identity unit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "productId", "organizationId", "createdAt"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": [
+        "manufactured",
+        "in_transit",
+        "received",
+        "verified",
+        "recalled",
+        "expired",
+        "revoked"
+      ]
+    },
+    "productId": { "type": "string", "minLength": 1 },
+    "organizationId": { "type": "string", "minLength": 1 },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "lotId": { "type": "string", "minLength": 1 },
+    "batchId": { "type": "string", "minLength": 1 },
+    "metadata": { "type": "object", "additionalProperties": true },
+    "expiresAt": { "type": "string", "format": "date-time" },
+    "revokedAt": { "type": "string", "format": "date-time" },
+    "_note": { "type": "string" }
+  }
+}

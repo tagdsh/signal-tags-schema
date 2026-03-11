@@ -1,0 +1,11 @@
+{
+  "id": "pid_example_001",
+  "type": "gtin",
+  "value": "00012345600012",
+  "organizationId": "org_example",
+  "description": "Example GTIN identifier",
+  "metadata": {
+    "source": "fixture"
+  },
+  "_note": "Testing fixture only. Not production data."
+}

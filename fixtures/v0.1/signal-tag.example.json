@@ -1,0 +1,13 @@
+{
+  "id": "st_example_001",
+  "status": "manufactured",
+  "productId": "prod_example_001",
+  "organizationId": "org_example",
+  "createdAt": "2026-02-25T10:00:00.000Z",
+  "lotId": "lot_example_001",
+  "batchId": "batch_example_001",
+  "metadata": {
+    "source": "fixture"
+  },
+  "_note": "Testing fixture only. Not production data."
+}

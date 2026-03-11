@@ -1,0 +1,16 @@
+{
+  "id": "te_example_001",
+  "eventType": "scan_verify",
+  "signalTagId": "st_example_001",
+  "actorId": "user_example",
+  "occurredAt": "2026-02-25T10:15:00.000Z",
+  "locationId": "loc_example_001",
+  "bizStep": "urn:epcglobal:cbv:bizstep:shipping",
+  "disposition": "urn:epcglobal:cbv:disp:in_transit",
+  "priorStatus": "in_transit",
+  "nextStatus": "verified",
+  "metadata": {
+    "source": "fixture"
+  },
+  "_note": "Testing fixture only. Not production data."
+}
